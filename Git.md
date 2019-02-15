@@ -16,6 +16,5 @@ remote에서 branch를 checkout한다. 
 remote branch에 old branch내용을 cherry-pick한다. 
 
 ### remote branch가 꼬였을때 
-`git gc --prune=now 
- git remote prune origin
-`
+git gc --prune=now 
+git remote prune origin
