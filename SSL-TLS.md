@@ -11,8 +11,9 @@
   * RSA - 소인수 분해 어려움 기반(https://www.slideshare.net/ssuser800974/ss-76664853)
   * 공개키 암호화 - public key로 암호화하면 private key로 복호화 해서 사용
     * RSA는 가능. DSA는 불가
-  * 반대로 private key로 암호화 하면 public key로 복호화 가능
-  * 전자서명 
+  * 개인키 암호화
+    * 전자서명에 해당
+    * 반대로 private key로 암호화 하면 public key로 복호화 가능
     * private key로 암호화 하면 public key로 검증 가능. 부인 방지(non repudiation) 기능.
     * DSA는 전자서명만 가능
 
