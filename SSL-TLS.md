@@ -1,7 +1,7 @@
 * 설명
   * 용어
     * authenticate - 본인이 맞는지 확인(otp)
-    * certificate - 기관이 자격을 인증함(자격증 운전면허)
+    * certificate - 기관이 자격을 인증함(자격증 운전면허). 공인 인증서 - 사용자 public key를 은행이 인증
   * Reference
    * [개요](https://www.ibm.com/support/knowledgecenter/ko/SSFKSJ_7.1.0/com.ibm.mq.doc/sy10660_.htm#sy10660___sy10660_6)
     * [인증 방법](https://www.ibm.com/support/knowledgecenter/ko/SSFKSJ_7.1.0/com.ibm.mq.doc/sy10670_.htm)
