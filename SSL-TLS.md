@@ -12,10 +12,22 @@
   * 공개키 암호화 - public key로 암호화하면 private key로 복호화 해서 사용
     * RSA는 가능. DSA는 불가
   * 개인키 암호화
-    * 전자서명에 해당
-    * 반대로 private key로 암호화 하면 public key로 복호화 가능
+    * 전자서명에 해당(https://www.ibm.com/support/knowledgecenter/ko/SSFKSJ_7.1.0/com.ibm.mq.doc/sy10520_.htm?view=kc)
+    * private key로 암호화 하면 public key로 복호화 가능
+    * 서명=원본->hash->privatekey로 암호화
+    * hash(원본) + 서명 -> (전송) -> 서명 복호화 == hash(원본) 로 검증
     * private key로 암호화 하면 public key로 검증 가능. 부인 방지(non repudiation) 기능.
     * DSA는 전자서명만 가능
+  * 대칭키
+    * 비밀키 혹은 세션내만 쓰이므로 session key라고 부름
+    * 키 동의/키 전달 메커니즘 필요
+      * 키 전달은 대칭키를 RSA public key로 암호화 해서 보내는 것임
+  * CA
+    * 공개키 repository에 대한 신뢰성 의문
+    * certificate authority 생겨남
+    *  public key certificate(공개키 인증서) 
+      * 사용자 공개키를 CA의 private key로 인증
+      * CA의 public key로 사용자 공개키를 검증(authenticate)
 
 
       
