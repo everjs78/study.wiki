@@ -7,5 +7,11 @@
   * 개요
     * 인증서 인증
       * CA의 public key로 인증서 검증 - client는 서버인증서(certificate)를 서버측 CA의 public key로 검증. 서버는 반대
+* 암호화 개념
+  * RSA - 소인수 분해 어려움 기반(https://www.slideshare.net/ssuser800974/ss-76664853)
+  * public key로 암호화하면 private key로 복호화 해서 사용
+  * 전자서명 
+    * private key로 암호화 하면 public key로 검증 가능. 부인 방지(non repudiation) 기능.
+
       
 
