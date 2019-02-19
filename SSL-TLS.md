@@ -14,6 +14,7 @@
   * 반대로 private key로 암호화 하면 public key로 복호화 가능
   * 전자서명 
     * private key로 암호화 하면 public key로 검증 가능. 부인 방지(non repudiation) 기능.
+    * DSA는 전자서명만 가능
 
 
       
