@@ -12,8 +12,9 @@
       * CA의 public key로 인증서 검증 - client는 서버인증서(certificate)를 서버측 CA의 public key로 검증. 서버는 반대
 * 암호화 개념
   * RSA - 소인수 분해 어려움 기반(https://www.slideshare.net/ssuser800974/ss-76664853)
+    * private key, public key 모두 암호화 가능하고 대응되는 public, private key로 복호화 할수 있다.
   * 공개키 암호화 - public key로 암호화하면 private key로 복호화 해서 사용
-    * RSA는 가능. DSA는 불가
+    * RSA는 가능. DSA는 불가    
   * 개인키 암호화
     * 전자서명에 해당(https://www.ibm.com/support/knowledgecenter/ko/SSFKSJ_7.1.0/com.ibm.mq.doc/sy10520_.htm?view=kc)
     * private key로 암호화 하면 public key로 복호화 가능
