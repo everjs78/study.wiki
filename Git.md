@@ -51,6 +51,8 @@ git remote prune origin
       git merge origin/mybranch
 
 == Merge commit revert하기 ==
+* **merge commit을 revert하면 해당 branch를 다시 merge하기 힘들다.**
+   * revert한후 branch를 수정후 다시 merge해야 하는 경우, 그냥 merge를 다시 하면 해당 branch를 마지막까지 merge할수 있다.
 * merge commit을 revert한 후 확인    
     git diff merge전commit HEAD    
 * **revert했던 브랜치를 다시 merge하면 처음에 merge하고 revert한 내용은 다시 merge하지 않는다. 따라서 merge commit은 revert하지 않는게 좋다**    
