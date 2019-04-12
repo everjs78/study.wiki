@@ -54,6 +54,7 @@ git remote prune origin
 * merge commit을 revert한 후 확인    
     git diff merge전commit HEAD    
 * **revert했던 브랜치를 다시 merge하면 처음에 merge하고 revert한 내용은 다시 merge하지 않는다. 따라서 merge commit은 revert하지 않는게 좋다**    
+  * 기존 revert commit을 revert하고 merge를 재시도하면 된다.
     git revert revertmerge     
     git merge branch    
     
