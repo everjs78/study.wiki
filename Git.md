@@ -40,3 +40,20 @@ git remote prune origin
 
     서브모듈 사용할 때 주의할 점들
     전체적으로 서브모듈은 어렵지 않게 사용할 수 있지만, 서브모듈의 코드를 수정하는 경우에는 주의가 필요하다. git submodule update 명령을 실행시키면 특정 브랜치가 아니라 슈퍼프로젝트에 저장된 커밋을 Checkout해 버린다. 그러면 detached HEAD라고 부르는 상태가 된다. detached HEAD는 HEAD가 브랜치나 태그 같은 간접 레퍼런스를 가리키지 않고 커밋을 가리키는 것을 말한다. 데이터를 잃어 버릴 수도 있기 때문에 일반적으로 detached HEAD 상태는 피해야 한다.
+
+== Branch merge ==
+* mybranch merge 하기   
+  * local의 mybranch를 merge하므로 최신으로 update필요    
+      git co mybranch    
+      git pull
+      git merge mybranch
+  * remote를 바로 merge
+      git merge origin/mybranch
+
+== Merge commit revert하기 ==
+* merge commit을 revert한 후 확인    
+    git diff merge전commit HEAD    
+* **revert했던 브랜치를 다시 merge하면 처음에 merge하고 revert한 내용은 다시 merge하지 않는다. 따라서 merge commit은 revert하지 않는게 좋다**    
+    git revert revertmerge     
+    git merge branch    
+    
