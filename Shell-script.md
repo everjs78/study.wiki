@@ -14,9 +14,19 @@ $ echo $MYMAP[foo]     # WRONG
 
 # simple regular expression with variable
 ~~~ 
+not regular expression pattern
 ${variable//pattern/replacement} 
 ~~~
 
+~~~
+regular expression
+if [[ $bpname =~ "BP*" ]]; then
+~~~
+
+# if condition
+~~~
+if [ ! -e genesis -o ! -e genesis.json ];
+~~~
 # util
 * json parser    
   * jq
