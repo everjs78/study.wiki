@@ -23,6 +23,11 @@ regular expression
 if [[ $bpname =~ "BP*" ]]; then
 ~~~
 
+# substitute variable
+~~~
+뒤에서 lonngest match = %%, 짧은 match =%, 앞에서 match=#으로 변경
+bpname=${file%%.toml}
+~~~
 # if condition
 ~~~
 if [ ! -e genesis -o ! -e genesis.json ];
