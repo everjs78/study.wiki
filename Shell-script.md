@@ -12,6 +12,10 @@ $ echo $MYMAP[foo]     # WRONG
 [foo]
 ~~~
 
+# simple regular expression with variable
+~~~ 
+${variable//pattern/replacement} 
+~~~
 
 # util
 * json parser    
