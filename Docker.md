@@ -10,6 +10,10 @@
 * CMD vs ENTRYPOINT
   * runtime에 override될 default argument가 있다면 CMD 좋음
   * excutable을 실행하거나, 매번 변경없이 실행하고자 하면 ENTRYPOINT가 좋음
+* WORKDIR
+  * cd와 같음
+* COPY/ADD
+  * ADD는 tar를 풀어서 올림
 # tip
 * image size 
   *   docker image ls
