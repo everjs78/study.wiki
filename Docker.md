@@ -1,3 +1,15 @@
+# command
+* CMD
+  * container시작시 수행 명령
+  * docker file당 1개
+  * 시작시 override 가능
+* ENTRYPOINT
+  * container시작시
+  * override불가 . 즉 변경없이 무조건 실행되어야 할 내용. 
+  * run image arg 로 argument받을수 있음
+* CMD vs ENTRYPOINT
+  * runtime에 override될 default argument가 있다면 CMD 좋음
+  * excutable을 실행하거나, 매번 변경없이 실행하고자 하면 ENTRYPOINT가 좋음
 # tip
 * image size 
   *   docker image ls
