@@ -1,3 +1,50 @@
+# Function
+~~~
+인자 : parameters
+
+function my_function(){
+   local value=$1
+   echo "my_function= ${value}"
+}
+ 
+# call my_function
+my_function 5678
+결과 전달받기
+
+#!/bin/sh
+function my_function(){
+   local value=$1
+   echo "my_function= ${value}"
+}
+ 
+# call my_function
+result=$(my_function 5678)
+ 
+echo "my_function [ ${result} ]"
+
+function my_function(){
+    echo "argv: $1 $2"
+    return 10
+}
+ 
+# call my_function
+my_function "myname" "acepro"
+result=$?
+ 
+echo "my_function [ ${result} ]"
+
+function my_function(){
+    echo "argv: $1 $2"
+    eval "$3='result'"
+}
+ 
+# call my_function
+result=""
+my_function "myname" "acepro" result
+ 
+echo "my_function [ ${result} ]"
+~~~
+
 # bash expression
 * bash associative array(map)
     
