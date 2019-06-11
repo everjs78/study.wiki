@@ -1,3 +1,8 @@
+# Expression 
+* increment(++) 하기
+~~~
+running=$((running + 1))
+~~~
 # Function
 ~~~
 인자 : parameters
