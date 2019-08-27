@@ -45,3 +45,6 @@
             return False
         return True
 </pre>
+* super() 메서드
+    * 상위 class의 함수 호출 가능
+  
