@@ -5,3 +5,5 @@
 * constructor (initializer)
 <pre>class Employee(object):
     def __init__(self, first, last, pay):</pre>
+* namespace
+    * instance namespace -> class namespace -> super namespace
