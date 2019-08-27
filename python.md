@@ -9,3 +9,39 @@
     * instance namespace -> class namespace -> super namespace
 * class variable 은 모든 instance가 동일 값을 공유
     * class static과 동일
+### Method
+* instance method - self 를 첫 인자로(convention)
+<pre>
+    def apply_raise(self):
+        self.pay = int(self.pay * self.raise_amount)</pre>
+* class method - cls를 첫인자로(convention), @classmethod decorator를 이용
+<pre>
+    @classmethod
+    def ssn_constructor(cls, ssn):
+        front, back = ssn.split('-')
+        sex = back[0]
+        
+        if sex == '1' or sex == '2':
+            year = '19' + front[:2]
+        else:
+            year = '20' + front[:2]
+            
+        if (int(sex) % 2) == 0:
+            sex = '여성'
+        else:
+            sex = '남성'
+            
+        month = front[2:4]
+        day = front[4:6]
+        
+        return cls(year, month, day, sex)</pre>
+* static method - class안에 존재하는 일반 함수 역할
+<pre>
+    @staticmethod
+    def is_work_day(day):
+        # weekday() 함수의 리턴값은
+        # 월: 0, 화: 1, 수: 2, 목: 3, 금: 4, 토: 5, 일: 6
+        if day.weekday() == 5 or day.weekday() == 6:
+            return False
+        return True
+</pre>
