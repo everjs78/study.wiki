@@ -47,4 +47,8 @@
 </pre>
 * super() 메서드
     * 상위 class의 함수 호출 가능
-  
+<pre>
+    def show_status(self):
+        super(Goblin, self).show_status()
+        print('공격 타입: {}'.format(self.attack_type))
+</pre>  
