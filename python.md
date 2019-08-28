@@ -52,3 +52,14 @@
         super(Goblin, self).show_status()
         print('공격 타입: {}'.format(self.attack_type))
 </pre>  
+## magic method
+* reference
+    * [schoolweb magit method & operator](http://schoolofweb.net/blog/posts/%ED%8C%8C%EC%9D%B4%EC%8D%AC-oop-part-6-%EB%A7%A4%EC%A7%81-%EB%A9%94%EC%86%8C%EB%93%9C-magic-method/)
+* 용도
+    * 생성자
+    * operator overloading
+* list
+    * __bases__ : base class
+    * __str__ : print(myobj) 와 같은 경우 string으로 출력
+    * __lt__
+    * __add__
