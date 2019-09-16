@@ -4,5 +4,7 @@
     * number type은 long
 * Text type
     * 형태소 분석용이므로, aggregation 이나 정렬이 불가능
+* Keyword type
+    * ignore_above 256 이면 256을 넘는 경우 empty로 저장되므로 조심할것
 
         
