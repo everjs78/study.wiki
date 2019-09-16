@@ -6,5 +6,7 @@
     * 형태소 분석용이므로, aggregation 이나 정렬이 불가능
 * Keyword type
     * ignore_above 256 이면 256을 넘는 경우 empty로 저장되므로 조심할것
+* Aggregation
+    * query의 결과 size와 관계없이 query 전체에 대해 aggregation은 동작함
 
         
