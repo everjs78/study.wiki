@@ -8,5 +8,12 @@
     * ignore_above 256 이면 256을 넘는 경우 empty로 저장되므로 조심할것
 * Aggregation
     * query의 결과 size와 관계없이 query 전체에 대해 aggregation은 동작함
+* Query Debugging
+>     POST movie/_validate/query?rewrite=true
+>      {
+>         "query" : {...} 
+>      }
+
+
 
         
