@@ -15,6 +15,39 @@
 >         "query" : {...} 
 >      }
     
-
-
-        
+* 새로운 index생성시 mapping을 template으로 부터 적용
+    *  다음은 nginx-access-log 라는 템플릿을 생성하는 것으로, 인덱스가 nginx-access-* 에 해당하는 패턴이라면, 지정된 mapping 으로 인덱스를 생성한다.
+    ```
+    템플릿 생성하기
+    다음은 nginx-access-log 라는 템플릿을 생성하는 것으로, 인덱스가 nginx-access-* 에 해당하는 패턴이라면, 지정된 mapping 으로 인덱스를 생성한다.
+    ## nginx-access-log 템플릿 생성
+    curl -X "PUT" "http://my-elasticsearch-server-host:9200/_template/nginx-access-log" \
+     -H 'Content-Type: application/json; charset=utf-8' \
+     -d $'{
+  "index_patterns": [
+     "nginx-access-*"
+  ],
+  "mappings": {
+    "log": { // type name
+      "properties": {
+        "ip": {
+          "type": "text"
+        },
+        "host": {
+          "type": "keyword"
+        },
+        "uri": {
+          "type": "text"
+        },
+        "datetime": {
+          "type": "date"
+        },
+        "@timestamp": {
+          "type": "date"
+        }
+      }
+    }
+    ........
+      }
+   }'
+```
