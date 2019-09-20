@@ -54,4 +54,14 @@
     ........
       }
    }'
-```
+    ```
+
+# 사용 예제
+* 생성
+    * curl -XPUT 'localhost:9200/customer?pretty 
+* index 리스트
+    * curl -XGET 'localhost:9200/_cat/indices?v'
+* insert 1 document
+    * > curl -XPOST 'localhost:9200/customer2/info/1?pretty' -H 'Content-Type: application/json' -d '{
+      > "name": "victolee"
+      > }'
