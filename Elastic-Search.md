@@ -65,3 +65,6 @@
     * > curl -XPOST 'localhost:9200/customer2/info/1?pretty' -H 'Content-Type: application/json' -d '{
       > "name": "victolee"
       > }'
+
+* 모든 index의 size보는 방법
+    * GET _cat/indices/everjs-2018*,everjs_rollup_idx?v
