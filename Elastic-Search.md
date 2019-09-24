@@ -68,3 +68,28 @@
 
 * 모든 index의 size보는 방법
     * GET _cat/indices/everjs-2018*,everjs_rollup_idx?v
+
+
+# 운영
+* elasticsearch
+```
+    sudo docker run -d --restart="always" --name elasticsearch \
+    -p 9200:9200 \
+    -p 9300:9300 \
+    -u 1000 \
+    -e "discovery.type=single-node" \
+    -e "bootstrap.memory_lock=true" --ulimit memlock=-1:-1 \
+    -v `pwd`/data:/usr/share/elasticsearch/data \
+    -v `pwd`/elasticsearch.yml:/usr/share/elasticsearch/config/elasticsearch.yml \
+    -v `pwd`/jvm.options:/usr/share/elasticsearch/config/jvm.options \
+    docker.elastic.co/elasticsearch/elasticsearch:6.7.0
+    
+    # kibana
+    sudo docker run -d --restart="always" --name kibana \
+    -p 5601:5601 \
+    -e SERVER_NAME=aergo-kibana \
+    --link elasticsearch:elasticsearch \
+    -e ELASTICSEARCH_hosts=http://localhost:9200 \
+    docker.elastic.co/kibana/kibana:6.7.0
+    # --network=aergo-horde \
+```
