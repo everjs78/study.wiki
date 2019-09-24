@@ -1,3 +1,13 @@
+## Venv 
+* 새 가상환경 생성
+```
+python3 -m venv my-test-env
+```
+* 가상환경 active
+``` 
+source ./my-test-env/bin/activate
+```
+
 ## closure
 * closure는 func.__closure__ 에 tuple로 저장
 
