@@ -3,6 +3,15 @@
 ```
 python3 -m venv my-test-env
 ```
+* package install
+    * my-test-env> 환경에서 pip install로 설치
+    * pip list로 확인 
+* pip로 관리
+```
+    pip list
+    pip freeze > requirements.txt
+    pip install -r requirements.txt   
+```
 * 가상환경 active
 ``` 
 source ./my-test-env/bin/activate
