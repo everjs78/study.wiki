@@ -17,6 +17,13 @@ python3 -m venv my-test-env
 source ./my-test-env/bin/activate
 ```
 
+## list comprehension
+* [ expression for item in iterable if 조건 ]
+```
+a_list = [number for number in range(1, 6) if number % 2 == 1]
+>>>> a_list
+[1, 3, 5]
+```
 ## closure
 * closure는 func.__closure__ 에 tuple로 저장
 
