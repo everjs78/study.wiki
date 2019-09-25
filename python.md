@@ -29,6 +29,7 @@ a_list = [number for number in range(1, 6) if number % 2 == 1]
 
 ## class
 * constructor (initializer)
+    * 자식 class에서 __init__호출시 자동으로 부모 __init__이 호출 안됨
 <pre>class Employee(object):
     def __init__(self, first, last, pay):</pre>
 * namespace
