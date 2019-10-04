@@ -121,4 +121,4 @@ a_list = [number for number in range(1, 6) if number % 2 == 1]
     waste_some_time(1000)
     </pre>
 * 더엄밀한 측정 
-    * timeit — Measure execution time of small code snippets
+    * timeit — Measure execution time of small code snippets(https://docs.python.org/3/library/timeit.html)
