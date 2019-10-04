@@ -124,12 +124,21 @@ a_list = [number for number in range(1, 6) if number % 2 == 1]
     * timeit — Measure execution time of small code snippets(https://docs.python.org/3/library/timeit.html)
 
 # Decorator
+* argument가 없는 기본 decorator
+<pre>
+def decorator_repeat(func):
+    @functools.wraps(func)
+    def wrapper_repeat(*args, **kwargs):
+        ...
+    return wrapper_repeat
+</pre>
 * argument가 있는 decorator pattern
 <pre>
 def repeat(num_times):
     def decorator_repeat(func):
-        ...
-    return decorator_repeat
+        def wrapper_repeat(*args, **kwargs):
+            ...
+    return wrapper_repeat
 ... 
 실제예 
 def repeat(num_times):
