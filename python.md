@@ -138,7 +138,8 @@ def repeat(num_times):
     def decorator_repeat(func):
         def wrapper_repeat(*args, **kwargs):
             ...
-    return wrapper_repeat
+        return wrapper_repeat
+    return decorator_repeat
 ... 
 실제예 
 def repeat(num_times):
