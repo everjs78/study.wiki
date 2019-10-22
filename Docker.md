@@ -78,3 +78,15 @@ RUN apt-get update && apt-get install -y \
 docker cp foo.txt mycontainer:/foo.txt
 docker cp mycontainer:/foo.txt . 
 ~~~ 
+# save/load 
+* 이미지를 파일로 생성하고 이후 파일에서 이미지를 로딩
+* http://pyrasis.com/book/DockerForTheReallyImpatient/Chapter20/29
+~~~
+$ sudo docker save -o nginx.tar nginx:latest
+$ sudo docker save -o redis.tar redis:latest
+$ sudo docker save ubuntu:14.04 > ubuntu14.04.tar
+$ sudo docker save ubuntu > ubuntu.tar
+
+$ sudo docker load < ubuntu.tar
+$ sudo docker images
+~~~
