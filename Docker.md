@@ -71,3 +71,10 @@ RUN apt-get update && apt-get install -y \
     package-two 
  && rm -rf /var/lib/apt/lists/*
 ~~~
+
+# copy 파일
+* https://stackoverflow.com/questions/22907231/copying-files-from-host-to-docker-container
+~~~
+docker cp foo.txt mycontainer:/foo.txt
+docker cp mycontainer:/foo.txt . 
+~~~ 
