@@ -7,7 +7,7 @@
     * npm을 각 package별로 수행하고 package사이의 dependency를 link해서 관리해준다.
     * 각 package를 서로 link해서 참조할수 있게 한다.
 * Typescript
-    * 
+    * javascript확장
 * Webpack
     * dist에 javascript를 bundle하기 위한 도구
 * Babel
