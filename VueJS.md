@@ -15,5 +15,7 @@
     * vue파일은 내부적으로 javascript로 compile되어 다른 javascript에 import
     * 각 component의 template/script/css section이 javascript의 구성으로 모두 변환
     * 각 해당 component객체가 상위 vue파일에 merge
+* export default 사용
+    * 해당 vue의 정보와 사용중인 components dependency를 등록해준다.
     
     
