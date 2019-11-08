@@ -12,6 +12,9 @@
     * javascript확장
 * Webpack
     * dist에 javascript를 bundle하기 위한 도구
+    * 여러 javascript는 loading이 느려짐 
+    * dependency graph를 그려 resource들을 bundling하는 역할. 장점은 빠름
+    * https://nesoy.github.io/articles/2019-02/Webpack
 * Babel
     * config에서 Babel 설정할수 있음
     * Webpack의 plugin중 하나
@@ -23,5 +26,4 @@
 * storybook
     * component가 잘 동작하는지 storybook으로 테스트
     * frontend-library의 lib-components에서 각 component를 테스트
-  
   
