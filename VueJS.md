@@ -11,7 +11,7 @@
     * Component연결 
         * App.vue의 template에 다른 component를 import해서 사용
     * ```최종 build후에는 index.html에 main.js + bundling된 다른 vue파일들이 import되어 rendering된다.```
-* 추정
+* 동작 추정
     * vue파일은 내부적으로 javascript로 compile되어 다른 javascript에 import
     * 각 component의 template/script/css section이 javascript의 구성으로 모두 변환
     * 각 해당 component객체가 상위 vue파일에 merge
