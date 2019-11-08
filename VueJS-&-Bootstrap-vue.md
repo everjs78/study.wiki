@@ -11,6 +11,39 @@
     * Component연결 
         * App.vue의 template에 다른 component를 import해서 사용
     * ```최종 build후에는 index.html에 main.js + bundling된 다른 vue파일들이 import되어 rendering된다.```
+* 상세
+    * template 
+    * export default 
+        * name, 사용중인 component, method, data() function을 추가
+        * ```
+          export default {
+          name: 'home',
+          data() {
+              return {
+                showPetForm: false,
+                formData: {
+                  name: '',
+                  age: 0,
+                  species: null
+                }
+              }
+          },
+          computed: {
+           ...mapGetters([
+           'animalsCount',
+           'getAllCats'
+           ])
+          },
+          methods: {
+            togglePetForm() {
+                this.showPetForm = !this.showPetForm
+            },
+            handleSubmit() {
+            }
+           }
+          }
+          ```
+    * script
 * 동작 추정
     * vue파일은 내부적으로 javascript로 compile되어 다른 javascript에 import
     * 각 component의 template/script/css section이 javascript의 구성으로 모두 변환
