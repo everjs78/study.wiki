@@ -17,5 +17,7 @@
     * 각 해당 component객체가 상위 vue파일에 merge
 * export default 사용
     * 해당 vue의 정보와 사용중인 components dependency를 등록해준다.
-    
+   
+# Bootstrap-vue
+* vue에서 import를 해주고 빌트인 bootstrap component를 사용한다.
     
