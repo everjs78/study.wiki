@@ -4,7 +4,8 @@
 * 최초 생성시 이미 service가 setup
     * package.json 생성
         * ```npm run server => vue-cli-service serve```
-    * public/index.html 이 project entry html 파일
+    * public
+        * index.html 이 project entry html 파일
     * main.js 가 project entry javascript 파일
         * App.vue(최초 vue파일)을 import한다.
         * new Vue(App)를 수행한다.
@@ -44,7 +45,10 @@
            }
           }
           ```
-    * script
+    * computed method 
+         * 변수가 변경시에만 재계산 
+    * watch method
+         * prop data가 변경 된 경우 
 * 동작 추정
     * vue파일은 내부적으로 javascript로 compile되어 다른 javascript에 import
     * 각 component의 template/script/css section이 javascript의 구성으로 모두 변환
