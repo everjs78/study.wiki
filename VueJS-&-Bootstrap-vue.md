@@ -14,7 +14,8 @@
 * 상세
     * template 
     * export default 
-        * name, 사용중인 component, method, data() function을 추가
+        * name, 사용중인 component, method, data() function, props을 추가
+        * 상위 component에서 bind해야하는 변수로는 props를 이용한다.
         * ```
           export default {
           name: 'home',
