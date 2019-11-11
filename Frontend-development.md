@@ -19,6 +19,7 @@
     * config에서 Babel 설정할수 있음
     * Webpack의 plugin중 하나
     * javascript 호환성 도구
+    * ES6를 ES5 문법으로 변환하여 old 브라우저에 대응
 * Cypress
     * 현재 안씀
     * selenium 대체제. 좀더 simple함
