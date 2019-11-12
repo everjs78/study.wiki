@@ -6,3 +6,16 @@ https://github.com/yjs03057/33-js-concepts#2-%EC%9B%90%EC%8B%9C-%EC%9E%90%EB%A3%
 * google angular에 채택
 * tsc 를 통해 typescript를 target javascript 버전으로 변환
 * Babel없이도 javascript 호환성 문제를 해결 
+
+# Javascript 문제점
+* global/function scope var 선언시 여러번 중복 선언 가능 
+    * let이 대안이됨 (ES6)
+* settimeout(func() { console.log(i)}) 시에 i가 loop안에서 쓰이면 마지막 i를 참조하는 문제
+    * IIFE를 써서 variable capturing하면 됨
+* 혼란스러운 this
+    * https://infoscis.github.io/2017/05/14/Understanding-javascript-function-invocation-and-this/
+    * javascirpt에서 this는 호출자가 호출한 형태에 의해 결정
+    * Unsugar한 최종 결과물은 call로 this를 지정
+        * 함수 - fn.call(window, arg) 
+        * 메서드 - obj.fn.call(obj, arglist)
+    * bind사용가면 this를 영구적으로 bind 가능
