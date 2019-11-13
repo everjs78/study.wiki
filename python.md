@@ -231,4 +231,10 @@ def fibonacci(num):
                error=True,
                )
     ```
+* comment
+    * multiline일때 2 space를 쓴다.
+    * docstring
+        * 모든 public modules, functions, classes, and methods에 쓴다.
+* package and module
+    * 짧게, 소문자 + _ 로 사용
 
