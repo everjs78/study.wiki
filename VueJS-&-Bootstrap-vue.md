@@ -49,6 +49,9 @@
          * 변수가 변경시에만 재계산 
     * watch method
          * prop data가 변경 된 경우 
+    * slot 개념 
+         * https://kr.vuejs.org/v2/guide/components-slots.html
+         * 하위 component에서 상위 component에서 전달한 html을 포함할수 있는 data를 사용
 * 동작 추정
     * vue파일은 내부적으로 javascript로 compile되어 다른 javascript에 import
     * 각 component의 template/script/css section이 javascript의 구성으로 모두 변환
