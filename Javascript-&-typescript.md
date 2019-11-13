@@ -19,3 +19,7 @@ https://github.com/yjs03057/33-js-concepts#2-%EC%9B%90%EC%8B%9C-%EC%9E%90%EB%A3%
         * 함수 - fn.call(window, arg) 
         * 메서드 - obj.fn.call(obj, arglist)
     * bind사용가면 this를 영구적으로 bind 가능
+
+# Typescript minor
+* path.resolve
+    * (a, b, c) 일때 c부터 b, a를 붙여 가면서 absolute path가 완성되면 return한다. 마지막까지 relative path이면 현재 directory를 앞에 붙인다.
