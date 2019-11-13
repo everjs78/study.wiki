@@ -220,5 +220,15 @@ def fibonacci(num):
       def munge(input: AnyStr): ...
       def munge() -> PosInt: ...
     ```
-
+    * keyword나 디폴트 지정시 스페이스 안씀
+* trailing 컴마
+    ```
+    FILES = [
+        'setup.cfg',
+        'tox.ini',
+    ]
+    initialize(FILES,
+               error=True,
+               )
+    ```
 
