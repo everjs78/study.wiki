@@ -241,3 +241,5 @@ def fibonacci(num):
     * camel case
 * Type
     * camel case + _ 소문자도 가능
+* Function , varialbe
+    * 소문자 + _ 로만 사용
