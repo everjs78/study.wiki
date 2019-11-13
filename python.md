@@ -237,4 +237,7 @@ def fibonacci(num):
         * 모든 public modules, functions, classes, and methods에 쓴다.
 * package and module
     * 짧게, 소문자 + _ 로 사용
-
+* class
+    * camel case
+* Type
+    * camel case + _ 소문자도 가능
