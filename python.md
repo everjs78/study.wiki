@@ -192,3 +192,33 @@ def fibonacci(num):
         return num
     return fibonacci(num - 1) + fibonacci(num - 2)
 </pre>
+
+# PEP8 style guide (https://www.python.org/dev/peps/pep-0008/#introduction)
+* tab = 4 spaces
+* max = 79 , comments와 docstring = 72
+* blacklines 
+    * function, class = 2 line
+    * method = 1 link
+* 소스파일 인코딩
+    * UTF-8 (or ASCII in Python 2)
+    * 이 경우 encoding 선언문은 두지 않는다.
+* import
+    * 항상 file top
+    * 한 라인에는 하나의 import
+    * package안의 여러 module은 한 line에 import 허용
+    * Absolute import를 추천
+    * 와일드카드 import는 피한다
+    * '__'로 시작하는 Dunder 선언은 모든 import앞에 온다.
+* 화이트스페이스
+    * 되도록 피한다
+    * ','앞에는 안쓴다.
+    * 스트링[앞:뒤] 인 경우 ':' 앞뒤로 다 붙이던가 다 띄운다.
+    * 변수 선언시 align 맞추기 위해 쓸데없는 스페이스 안쓴다.
+    * a = 1*2 + 3*4 처럼 우선순위가 낮으면 스페이스를 쓴다.
+* 함수
+    ```
+      def munge(input: AnyStr): ...
+      def munge() -> PosInt: ...
+    ```
+
+
