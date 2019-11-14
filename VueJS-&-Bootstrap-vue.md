@@ -58,7 +58,21 @@
     * 각 해당 component객체가 상위 vue파일에 merge
 * export default 사용
     * 해당 vue의 정보와 사용중인 components dependency를 등록해준다.
-   
+* model property
+    * ```
+      Vue.component('my-checkbox', {
+        model: {
+          prop: 'checked',
+          event: 'change'
+         },
+        props: {
+          // 다른 목적을 위해 `value` prop를 사용할 수 있습니다.
+          checked: Boolean,
+         value: String
+        },
+        //
+       })
+      ```   
 # Bootstrap-vue
 * vue에서 import를 해주고 빌트인 bootstrap component를 사용한다.
 
