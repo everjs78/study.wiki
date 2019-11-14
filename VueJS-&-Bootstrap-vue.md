@@ -61,4 +61,8 @@
    
 # Bootstrap-vue
 * vue에서 import를 해주고 빌트인 bootstrap component를 사용한다.
+
+# typescript 지원
+* vue create + 프로젝트시 typescript를 체크하면 됨 
+    * 이 때 class지원 여부, route 지원 여부 지정가능
     
