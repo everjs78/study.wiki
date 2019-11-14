@@ -59,6 +59,7 @@
 * export default 사용
     * 해당 vue의 정보와 사용중인 components dependency를 등록해준다.
 * model property
+    * 사용자 정의 v-model 생성. 특정 prop 변수의 event를 정의
     * ```
       Vue.component('my-checkbox', {
         model: {
