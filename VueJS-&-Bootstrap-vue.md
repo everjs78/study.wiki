@@ -74,6 +74,8 @@
         //
        })
       ```   
+* "$t" 
+    * localization시에 특정 문자열에 binding
 # Bootstrap-vue
 * vue에서 import를 해주고 빌트인 bootstrap component를 사용한다.
 
