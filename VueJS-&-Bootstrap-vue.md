@@ -102,4 +102,13 @@
 # typescript 지원
 * vue create + 프로젝트시 typescript를 체크하면 됨 
     * 이 때 class지원 여부, route 지원 여부 지정가능
+# eslint
+* Vuejs 파일에 대해 eslint indent 무시
+    * ```   
+      "vue/script-indent": ["error", TYPE, {
+      "baseIndent": 0,
+      "switchCase": 0,
+      "ignores": []
+      }]
+    ```
     
