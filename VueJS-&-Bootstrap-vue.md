@@ -97,7 +97,38 @@
       </i18n>
       ```
 * this.$refs 
-
+# config with webpack 
+* vue.config.js에 각 vue project에 대한 동작 정의. webpack에 대한 내용도 추가
+   * ```
+      module.exports = function generateVueConfig(serviceName) {
+        const publicPath = `/view/${serviceName}`;
+        return {
+           pluginOptions: {
+          i18n: {
+            locale: 'en',
+            fallbackLocale: 'en',
+            localeDir: 'locales',
+            enableInSFC: true
+          }
+        },
+        publicPath,
+        devServer: {
+           proxy: 'http://localhost:5000'
+        },
+        configureWebpack: {
+          resolve: {
+            alias: {
+              'vue$': require('path').resolve(__dirname, '../../node_modules/vue/dist/vue.runtime.esm.js')
+            }
+          },
+          plugins: [
+            appManifestPlugin(publicPath),
+            new webpack.IgnorePlugin(/^\.\/locale$/, /moment$/),
+            ],
+          }
+        }
+       };
+    ```
 # Bootstrap-vue
 * vue에서 import를 해주고 빌트인 bootstrap component를 사용한다.
 
