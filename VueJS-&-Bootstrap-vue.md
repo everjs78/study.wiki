@@ -105,7 +105,7 @@
 # eslint
 * Vuejs 파일에 대해 eslint indent 무시
     * ```   
-      "vue/script-indent": ["error", TYPE, {
+      "vue/script-indent": ["error", 2, {
       "baseIndent": 0,
       "switchCase": 0,
       "ignores": []
