@@ -96,6 +96,8 @@
       }
       </i18n>
       ```
+* this.$refs 
+
 # Bootstrap-vue
 * vue에서 import를 해주고 빌트인 bootstrap component를 사용한다.
 
