@@ -129,6 +129,10 @@
         }
        };
     ```
+* form에 대한 v-model 적용- 각 form element에 대해 다른 propoerty와 event를 사용한다.
+    * text and textarea elements use value property and input event;
+    * checkboxes and radiobuttons use checked property and change event;
+    * select fields use value as a prop and change as an event.
 # Bootstrap-vue
 * vue에서 import를 해주고 빌트인 bootstrap component를 사용한다.
 
