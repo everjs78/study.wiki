@@ -41,3 +41,33 @@ func main() {
 	fmt.Printf("read bool + %v \n", y)
 }
 ~~~
+# interface에 nil 대입시 nil체크 할수 없다. 
+~~~
+type MyI interface {
+    ok() string
+}
+
+type SI struct {
+}
+
+func (x *SI)ok() string {
+    return "ok"
+}
+
+
+type Test struct {
+    A string
+    b MyI
+}
+
+func main() {
+    var a *SI = nil
+    t := Test{A: "not nil", b:a}
+
+    if t.b != nil {
+        fmt.Printf("%p", t.b)
+    }
+}
+
+> "not nil" 출력
+~~~
