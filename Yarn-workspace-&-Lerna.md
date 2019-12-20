@@ -1,3 +1,4 @@
+참고 (https://doppelmutzi.github.io/monorepo-lerna-yarn-workspaces/)
 # Monorepo
 * 한 repository안에 여러 mini repository가 존재 
 * 각 mini repository는 별도의 package.json을 가짐
