@@ -39,4 +39,54 @@
       l = l.next
     end
    ```
-    
+* local, global variable
+    * local x 
+    * 명시적 block 생성
+    ```
+    do
+       local a, b
+    end
+    ```        
+* if 
+    ```
+    if op == "+" then
+      r = a + b
+    elseif op == "-" then
+      r = a - b
+    ...
+    else
+      error("invalid operation")
+    end
+    ```
+* while
+   ```
+   while a[i] do
+      print(a[i])
+      i = i + 1
+    end
+   ```
+* for 
+   ```
+   for var=from,to,step do
+      something
+    end
+   ```
+* function default argument
+   ```
+   function incCount (n)
+      n = n or 1
+      count = count + n
+   end
+   ```
+* variable argment 
+   * f(...) -> access arg
+* unpack
+   * unpack({ "a", "b", "c"}) -> "a", "b", "c" 개별 리턴
+* named argument
+   * {} 로 호출하고 function에 single argument(이름은 중요X) table을 사용해야함
+   ```
+    rename{old="temp.lua", new="temp1.lua"}
+    function rename (arg)
+      return os.rename(arg.old, arg.new)
+    end
+   ```
