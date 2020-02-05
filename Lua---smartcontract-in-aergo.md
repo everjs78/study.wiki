@@ -99,3 +99,11 @@
         stack[i] = stack[i] .. table.remove(stack)
       end
    ```
+* object orient
+    * ':' 사용시 self를 parameter로 기술하지 않아도 됨
+    ```
+    function Account:withdraw (v)
+      self.balance = self.balance - v
+    end
+    ```
+    * a:withdraw(100.00) - 메서드 call
