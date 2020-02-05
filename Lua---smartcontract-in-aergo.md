@@ -90,3 +90,12 @@
       return os.rename(arg.old, arg.new)
     end
    ```
+* reverse for
+   ```
+   for i=table.getn(stack)-1, 1, -1 do
+        if string.len(stack[i]) > string.len(stack[i+1]) then
+          break
+        end
+        stack[i] = stack[i] .. table.remove(stack)
+      end
+   ```
