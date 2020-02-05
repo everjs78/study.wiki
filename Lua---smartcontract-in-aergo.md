@@ -107,3 +107,11 @@
     end
     ```
     * a:withdraw(100.00) - 메서드 call
+* metatable
+    * setmetatable()을 이용하여 operator 변경 가능 
+    * +, -, <, [] 등에 대응
+    * 모든 value가 동일 metatable을 이용하게 생성자에서 매번 set하게 해야함
+* __index 
+    * 존재하지 않는 field에 access시 call
+    * a = var.field 경우 field가 var에 없으면 __index method를 호출
+    * single inheritance역할을 할수 있음. 없는 field에 대해 상위를 호출하게 되므로
