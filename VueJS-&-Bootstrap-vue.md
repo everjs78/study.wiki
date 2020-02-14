@@ -152,4 +152,6 @@
 # event 전파 막기
 * @click.stop 
     * stop event가 상위 DOM으로 전파되는 것을 막는다.
+* 해당 DOM의 event를 막으려면 event.preventDefault() 
+* 둘가 막으려면 evnet.preventDefault()와 event.stopPropagattion() 모두 막아야 한다.
     
