@@ -148,4 +148,8 @@
       "ignores": []
       }]
     ```
+
+# event 전파 막기
+* @click.stop 
+    * stop event가 상위 DOM으로 전파되는 것을 막는다.
     
