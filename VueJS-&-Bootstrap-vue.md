@@ -148,7 +148,9 @@
       "ignores": []
       }]
     ```
-
+# event
+* v-on:이벤트이름
+    * v-on:click="함수()"
 # event 전파 막기
 * @click.stop 
     * stop event가 상위 DOM으로 전파되는 것을 막는다.
