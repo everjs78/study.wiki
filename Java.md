@@ -43,12 +43,22 @@
     * double : 1 + 11(지수) + 52(가수)
 * 정수 연산
     * **int로 변환한후 연산,연산후 결과도 int**
+    * long, double이 포함되어 있으면 가장 큰 type으로 변환
     * char, short , byte 연산 결과도 항상 int 
     * char a = 'a'; int b = a + 1; a = (char)b; 
     * -shortA (int 타입이됨)
+* 실수 연산
+    * 0.1을 근사치로 표현
+    * 1 - 0.7 = 0.299999999..3 으로 근사함
+* NaN/Infinity
+    * 정수 / 0 = ArithmaticException 발생
+    * 실수 / 0 = NaN
+    * 실수 % 0.0 = Infinity
 ##  String 
 * 기본 type이 아닌 class
    * 참조변수 reference로 사용
+* string == string 은 동일 객체에만 true
+* boolean b = str.equals(str2)
 
 
 
