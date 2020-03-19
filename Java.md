@@ -1,4 +1,5 @@
 # Type 
+* java에는 unsigned가 없다. char는 unsigned short와 동일
 * byte - -128 ~ 127 
 * char - 0 ~ 65535 
     * unicode (2byte) 를 나타냄
@@ -26,7 +27,25 @@
 # type 변환
 * byte -> char 는 변환 불가
     * char는 양수만 가능 
-
+* Small -> BIG
+    * implicit casting 가능
+* Big -> Small 
+    * (char) (int) 처럼 강제 타입 casting 필요
+    * unicode를 int에서 char로 변환 
+        * int a = 'a' ;  char b = (char)a;  
+* 최소/최대 
+    * Byte.MAX_VALUE, Byte.MIN_VALUE
+    * Integer, Short, Long, Float, Double에 대해 존재
+* 실수 유효값 손실
+    * int -> double 사용
+    * float : 1 + 8(지수) + 23(가수)
+       * 23bit 가수는 32bit int에 유효숫자가 부족할 수 있음
+    * double : 1 + 11(지수) + 52(가수)
+* 정수 연산
+    * **int로 변환한후 연산,연산후 결과도 int**
+    * char, short , byte 연산 결과도 항상 int 
+    * char a = 'a'; int b = a + 1; a = (char)b; 
+    * -shortA (int 타입이됨)
 ##  String 
 * 기본 type이 아닌 class
    * 참조변수 reference로 사용
