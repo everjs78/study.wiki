@@ -35,3 +35,18 @@ https://github.com/yjs03057/33-js-concepts#2-%EC%9B%90%EC%8B%9C-%EC%9E%90%EB%A3%
            type: 'default',
           })),
           ];
+# Record vs Dictionary
+* record는 key가 known
+``` 
+extend('exist_pair', {
+  params: ['other'],
+  validate: (value, { other }: Record<string, any>) => {
+    if (!Boolean(value) && Boolean(other)) {
+      return false;
+    }
+    return true;
+  },
+  message: (_, values) => String(i18n.t('validations.exist_pair', values)),
+});
+```
+* dictionary는 key가 unknown
