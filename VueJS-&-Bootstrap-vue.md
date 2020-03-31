@@ -157,3 +157,20 @@
 * 해당 DOM의 event를 막으려면 event.preventDefault() 
 * 둘가 막으려면 evnet.preventDefault()와 event.stopPropagattion() 모두 막아야 한다.
     
+
+# Vee-Validate
+* typescript rule 정의 파라미터 style
+```
+extend('exist_pair', {
+  params: ['other'],
+  validate: (value, { other }: Record<string, any>) => {
+    if (!Boolean(value) && Boolean(other)) {
+      return false;
+    }
+    return true;
+  },
+  message: (_, values) => String(i18n.t('validations.exist_pair', values)),
+});
+```
+* optional field는 empty일 때 validate안함
+* dynamic required위해 required_if 사용
