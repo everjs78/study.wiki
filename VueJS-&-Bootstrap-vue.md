@@ -159,6 +159,39 @@
     
 
 # Vee-Validate
+* vuei18n과 함께 동작 하기 위해 rule 추가시  message항목에 다음과 같이 사용
+     ```message: (_, values) => String(i18n.t('validations.exist_pair', values))```
+* locale 적용
+    * 참고 - https://logaretm.github.io/vee-validate/guide/localization.html#using-the-default-i18n
+    * locale json 파일로 존재
+        * vee-validate/dist/locale/en.json  [ko.json]          
+    * **json loading 할수 있으나 typescript에서 실패함**
+        * json을 static하게 module로 import 하는 방법 존재하나 typescript에서 잘안됨. 여러방법 시도후 실패
+        * json module로 loading 가능 옵션
+          ```ts.config.json
+             "esModuleInterop": true,
+             "resolveJsonModule": true,```
+        * valid한 json을 lint하지않게 해야함. lint 에러 난리남. 결론은 lint option 먹이는데 실패
+          ```tslint.json
+          "linterOptions": {
+          "exclude": ["*.json", "**/*.json"
+           }
+          ```
+        * locale을 모듈로 등록해야 한다고 함 
+          ```
+          // vee-validate.d.ts (파일추가 필요)
+          declare module 'vee-validate*';
+          ```
+        * 직업 en.json 등을 프로젝트내에 i18n을 위한 src/local/en.json 에 직접 추가함. loading은 i18n message loading에 이미 포함됨
+            * 단 아래 구조를 지켜야 함 
+              ```{
+                "validation": 
+                    "alpha": "The {_field_} field may only contain alphabetic characters",
+                   ...
+                  }
+              ```
+
+
 * typescript rule 정의 파라미터 style
 ```
 extend('exist_pair', {
@@ -172,5 +205,7 @@ extend('exist_pair', {
   message: (_, values) => String(i18n.t('validations.exist_pair', values)),
 });
 ```
+## 주의사항
 * optional field는 empty일 때 validate안함
-* dynamic required위해 required_if 사용
+* 다른 필드가 존재하면 required로 동작 처리 
+    * required_if 사용
