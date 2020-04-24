@@ -110,3 +110,10 @@ shell script socat TCP-LISTEN:2375,reuseaddr,fork UNIX-CONNECT:/var/run/docker.s
 지금 windows 컴의 elastic search configure 파일을 mini의 docker에 mount 해줘야하는데 그걸 어떻게 설정해야할지 알아봐야겠다.
 
 ```
+
+# Docker network
+* 관련 명령어
+    * bridge 환경 보기 
+         * docker network inspect bridge
+    * Host 환경 보기
+         * docker network inspect host
