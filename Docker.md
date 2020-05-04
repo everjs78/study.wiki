@@ -112,8 +112,23 @@ shell script socat TCP-LISTEN:2375,reuseaddr,fork UNIX-CONNECT:/var/run/docker.s
 ```
 
 # Docker network
+* user defined bridge network사용시 container name으로 naming service 제공
 * 관련 명령어
     * bridge 환경 보기 
          * docker network inspect bridge
     * Host 환경 보기
          * docker network inspect host
+# 권한 문제 
+* docker 실행은 root만 가능. 다른 계정으로 실행하려면 docker 권한 주면 됨
+* container 내부에서 기본은 root로 실행. writing한 file도 root로 저장
+    * 내부 process를 다른 계정으로?
+    ```
+    FROM ubuntu:focal
+
+    RUN apt-get update
+    RUN apt-get install -y git
+    RUN groupadd -g 999 appuser
+    RUN useradd -r -u 999 -g appuser appuser
+
+    USER appuser
+    ```
