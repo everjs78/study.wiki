@@ -1,5 +1,6 @@
 NGINX를 Frontend에 설정한다.
-
+* config 파일 위치
+    * nginx.conf - /usr/local/nginx/conf, /etc/nginx, or /usr/local/etc/nginx
 * docker로 띄운다. 
     > docker run --name everjs-nginx -v $NGINX_DIR/nginx.conf:/etc/nginx/nginx.conf:ro -v $NGINX_DIR/html:/usr/share/nginx/html:ro -d -p 80:80 nginx   
 
@@ -17,3 +18,13 @@ NGINX를 Frontend에 설정한다.
        scgi_temp_path        /tmp/scgi_temp;
        ... 
     ```
+
+# Gunicorn 설정
+```
+export PYTHONUNBUFFERED=1
+export AEM_HOME=/Users/everjs/work/python/aergo-enterprise-manager-backend
+export LC_ALL=en_US.UTF-8
+
+export PYTHONPATH=$AEM_HOME:$AEM_HOME/src:
+gunicorn  -b 127.0.0.1:4000 aem:aem_app
+```
