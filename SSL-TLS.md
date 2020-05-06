@@ -33,6 +33,13 @@
       * 사용자 공개키를 CA의 private key로 인증
       * CA의 public key로 사용자 공개키를 검증(authenticate)
 
-
+# TLS 1.3 
+* 서로 인증서 교환하면서 신원 확인 먼저 거침 
+    * 서버만 인증서를 보내는 경우가 많음
+* DH (디피/헬먼) 키교환
+    * 각자 priv/pub key를 생성
+    * priv A + pub B = priv B + pub A = shared secret 대칭키
+    * 이 대칭키로 AES 대칭키를 주고 받는다. 
+    * 임시 priv/pub key를 사용하면 ephimeral이라고 부름
       
 
