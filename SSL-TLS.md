@@ -41,5 +41,7 @@
     * priv A + pub B = priv B + pub A = shared secret 대칭키
     * 이 대칭키로 AES 대칭키를 주고 받는다. 
     * 임시 priv/pub key를 사용하면 ephimeral이라고 부름
+    * 이 대칭키는 ecdsa.. 암호화가 느려 실제 통신에는 못씀
+* DH로 AES 대칭키를 주고 받은후 이 값으로 암호화
       
 
