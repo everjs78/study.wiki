@@ -15,3 +15,4 @@
 * parameter
     * this.props 로 predefined되어 있음
     * value={ data.myValue } 형태로 쓰면 됨
+* styled-components등을 사용하지 않는 이상 컴포넌트의 스타일시트를 별도의 파일에 작성해야 한다.
