@@ -5,7 +5,10 @@
      * this가 bind되어 있지 않다.
      * constructor에서 bind 
          > constructor() {
+         >     super();
          >     this.handler = this.handler.bind(this);
          > }
      * arrow function 사용
          > handler = () => {} ;
+     * argument를 전달 하기 위해서는 argument 없는 function으로 감싸야함. 혹은 arrow function을 handler에 inline으로 쓰면 됨
+         > () => handler(arg) 형태로 쓰면됨
