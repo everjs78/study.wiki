@@ -12,3 +12,6 @@
          > handler = () => {} ;
      * argument를 전달 하기 위해서는 argument 없는 function으로 감싸야함. 혹은 arrow function을 handler에 inline으로 쓰면 됨
          > () => handler(arg) 형태로 쓰면됨
+* parameter
+    * this.props 로 predefined되어 있음
+    * value={ data.myValue } 형태로 쓰면 됨
