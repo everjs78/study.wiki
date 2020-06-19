@@ -1,6 +1,11 @@
  [유튜브 Tutorial](https://www.youtube.com/watch?v=Ke90Tje7VS0)
 
 # 요약
+* vscode 
+    * prettier
+    * simple react code snippet
+        * icc
+        * sfc
 * event function 
      * this가 bind되어 있지 않다.
      * constructor에서 bind 
