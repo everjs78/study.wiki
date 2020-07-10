@@ -11,19 +11,3 @@
 * 필요시 client에서 rest로 Flask의 특정 url에 요청 날림 
 * 결과는 jsan으로 받음
 
-# intellij 설정
-    Edit Configuration
-
-    아래 방식은 flask run이 아닌 aem.py를 직접 실행하는 방식이다.
-
-    * script path
-    > project/src/main.py
-    
-    * Environment var
-    PYTHONUNBUFFERED=1;PYDEVD_USE_FRAME_EVAL=NO;FLASK_ENV=development;LC_ALL=en_US.UTF-8;FLASK_APP=main.py;FLASK_DEBUG=1
-    
-    * Working directory
-     project/src
-    
-    * python interpreter
-    venv interpreter를 지정
