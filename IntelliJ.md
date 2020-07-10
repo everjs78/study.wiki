@@ -4,6 +4,22 @@
 * project_settings/modules/ 에 Dependencies/Module SDK를 정확하게 지정
 * python src디렉토리를 src root로 지정한다.
 
+# flask Configuration
+    Edit Configuration
+
+    아래 방식은 flask run이 아닌 aem.py를 직접 실행하는 방식이다.
+
+    * script path
+    > project/src/main.py
+    
+    * Environment var
+    PYTHONUNBUFFERED=1;PYDEVD_USE_FRAME_EVAL=NO;FLASK_ENV=development;LC_ALL=en_US.UTF-8;FLASK_APP=main.py;FLASK_DEBUG=1
+    
+    * Working directory
+     project/src
+    
+    * python interpreter
+    venv interpreter를 지정
 # regexp
 * group 패턴 replace
     * grouping - (pattern)
