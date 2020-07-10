@@ -7,7 +7,7 @@
 # flask Configuration
     Edit Configuration
 
-    아래 방식은 flask run이 아닌 aem.py를 직접 실행하는 방식이다.
+    아래 방식은 flask run이 아닌 main.py를 직접 실행하는 방식이다.
 
     * script path
     > project/src/main.py
