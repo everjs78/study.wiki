@@ -3,5 +3,5 @@
 * 하지만 router link를 click하면 javascript로 vue route component를 갱신
     * 이건 SPA라고 볼수 있다
     * html link를 click하면 서버로 직접 요청 보냄
-* url을 브라우저에 직접 입력 하거나 브라우저에서 reload하면 웹서버로 직접 해당 URL을 요청\
+* url을 브라우저에 직접 입력 하거나 브라우저에서 reload하면 웹서버로 직접 해당 URL을 요청
     * 웹서버 or backend에 해당 url을 처리하는 mapping이 있어야 함
