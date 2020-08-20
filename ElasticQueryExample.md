@@ -1,3 +1,8 @@
+# Kibana
+    container.name:"aergonode-4c46797e-9b01-4911-840c-fbf2a9a08ce4" AND event.module:"docker" AND docker.cpu.total.pct:[20 TO *]
+# ES query
+
+
     GET _search
     {
       "query": {
