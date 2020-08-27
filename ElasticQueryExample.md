@@ -118,4 +118,77 @@
         }
       }
     }
+    GET /aergorollup-aergostat-badade1a-9d97-4246-9abc-9bc3d6c039ea/_rollup_search
+    {
+      "size": 0,
+      "_source": [
+        "block_meta.header.block_no",
+        "block_meta.header.tx_count"
+      ],
+      "query": {
+        "bool": {
+          "filter": [
+            {
+              "range": {
+                "@timestamp": {
+                  "gte": 1598325869344,
+                  "lt": 1598408674432
+                }
+              }
+            },
+            {
+              "bool": {
+                "should": [
+                  {
+                    "bool": {
+                      "must": [
+                        {
+                          "term": {
+                            "node_id": "82c528c2-8bd3-4e9e-b2f2-c7d97e0cbaae"
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "bool": {
+                      "must": [
+                        {
+                          "term": {
+                            "node_id": "ed7adbed-2fbb-47c0-9fab-cdd65b5f8aa8"
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      "sort": [{"@timestamp": {"order": "desc"}}],
+      "aggs": {
+        "daily_request": {
+          "date_histogram": {
+            "field": "@timestamp",
+            "interval": "60m"
+          },
+          "aggs": {
+            "block_meta": {
+              "terms": {
+                "field": "node_id"
+              },
+              "aggs": {
+                "block_no": {
+                  "max": {
+                    "field": "block_meta.header.block_no"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
 
