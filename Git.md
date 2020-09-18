@@ -3,6 +3,11 @@
     * /settings/SSK-KEY에 SSH id_rsa.pub 내용을 추가 (여러개 추가 가능)
 * Host 설정
     * github.com으로 접속시 ssh config에 특정 key
+         ```Host github.com
+             HostName       github.com
+             IdentityFile   ~/.ssh/everjs_id_rsa
+             IdentitiesOnly yes```
+
 * git config 설정
     * SSH를 사용하게 해야 인증 가능 
         *  `git config --global url.ssh://git@github.com/.insteadOf https://github.com/`
