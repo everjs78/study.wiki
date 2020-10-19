@@ -1,7 +1,4 @@
 # Vuejs(app) 에 global dialog를 추가하기
-* [global confirm component](https://gist.github.com/eolant/ba0f8a5c9135d1a146e1db575276177d)
-* [typescript 지원 예제 코드](https://codesandbox.io/embed/example-options-api-minimal-xt21i)
-* this.$app에 
     <template>
       <v-app>
         <v-content>
@@ -36,3 +33,7 @@
       }
     });
     </script>
+* [global confirm component](https://gist.github.com/eolant/ba0f8a5c9135d1a146e1db575276177d)
+* [typescript 지원 예제 코드](https://codesandbox.io/embed/example-options-api-minimal-xt21i)
+
+ 
