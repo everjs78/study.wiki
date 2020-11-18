@@ -1,3 +1,5 @@
+vue component안에서 this.$prop 으로 사용하기 위해 기본으로 추가한 plugin으로는 사용불가하다. 아래와 같이 this.$prop interface를 App component에 추가해야 한다.
+
 ### notification 을 위한 this.$notify interface 추가하기
     
      import Vue from 'vue';
