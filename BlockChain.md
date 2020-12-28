@@ -1,3 +1,1 @@
 * [[Consensus]]
-* [[BlockValidation]]
-* [[ChainSync]]
