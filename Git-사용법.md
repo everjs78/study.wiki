@@ -1,4 +1,4 @@
-= 존재하는 프로젝트를 github에 등록 =
+# 존재하는 프로젝트를 github에 등록
 * github에 repository 생성하기 
 * 내 프로젝트 추가하기
 
