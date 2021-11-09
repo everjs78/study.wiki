@@ -1,5 +1,5 @@
 # 브라켓 expression
-OSIX Bracket Expressions
+POSIX Bracket Expressions
 
 POSIX bracket expressions are a special kind of character classes. POSIX bracket expressions match one character out of a set of characters, just like regular character classes.
 
