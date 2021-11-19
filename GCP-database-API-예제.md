@@ -30,6 +30,8 @@ class CompanyService:
 
 def get_source_metas_ref(customer_code):
     return CompanyService.COMPANY_COLLECTION.document(customer_code).collection(SOURCE_META_COLLECTION)
+```
+
 # Bigquery 
 ```
 
