@@ -132,3 +132,8 @@ shell script socat TCP-LISTEN:2375,reuseaddr,fork UNIX-CONNECT:/var/run/docker.s
 
     USER appuser
     ```
+# 실행 Tip
+* Shell script로 docker 실행하기
+    ```
+    docker run -it myflask:latest sh
+    ```
