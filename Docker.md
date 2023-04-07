@@ -137,3 +137,7 @@ shell script socat TCP-LISTEN:2375,reuseaddr,fork UNIX-CONNECT:/var/run/docker.s
     ```
     docker run -it myflask:latest sh
     ```
+* container에서 종료없이 나가기
+  ~~~
+  Ctrl + P + Q
+  ~~~
