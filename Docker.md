@@ -141,3 +141,8 @@ shell script socat TCP-LISTEN:2375,reuseaddr,fork UNIX-CONNECT:/var/run/docker.s
   ~~~
   Ctrl + P + Q
   ~~~
+* 실행중인 container에 환경변수 설정 확인하기
+  ~~~
+  docker exec my-nginx env
+  ~~~
+
