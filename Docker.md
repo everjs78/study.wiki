@@ -1,3 +1,11 @@
+# 사용과정 
+~~~
+* 이미지 빌드
+docker image build . -t myflask
+* container bash 실행
+docker run -it myflask:latest sh
+
+~~~
 # command
 * CMD
   * container시작시 수행 명령
