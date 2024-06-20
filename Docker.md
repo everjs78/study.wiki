@@ -23,6 +23,11 @@ docker run -D -p 5000:5000 -e PORT=5000 myflask:latest
   * cd와 같음
 * COPY/ADD
   * ADD는 tar를 풀어서 올림
+# 환경 변수 사용
+Docker file 에서 $환경변수 로 사용
+~~~
+ ex) CMD exec gunicorn --bind :$PORT manager:app --timeout 3600 --pythonpath='/' --workers 2
+~~~
 # 유용한 cli command
 * Containers
   * Use docker container my_command
