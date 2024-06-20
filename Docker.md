@@ -4,7 +4,8 @@
 docker image build . -t myflask
 * container bash 실행
 docker run -it myflask:latest sh
-
+* container daemon 으로 실행
+docker run -D -p 5000:5000 -e PORT=5000 myflask:latest
 ~~~
 # command
 * CMD
